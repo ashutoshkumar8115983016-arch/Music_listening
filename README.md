@@ -22,7 +22,7 @@ To build a listening behavior dashboard that answers:
 ## 🖥️ Dashboard Pages & Previews
 
 ### 1. Overview — Listening Performance
-![Spotify Overview](screenshots/01_overview.png)
+![Spotify Overview](screenshot/Overview.png)
 - **Platform slicer** (Android, Cast to device, iOS, Mac, Windows) + Multiple selection dropdown
 - **3 KPI columns** — Albums Played (5,289), Artists Played (2,886), Tracks Played (8,686)
 - **Area/Line Charts** — Albums/Artists/Tracks Played Over Time (2016–2024) with min/max highlighted points
